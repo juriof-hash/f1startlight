@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Maximize2, Minimize2, Volume2 } from 'lucide-react';
 import { f1Audio } from './audio/f1Audio';
 import { ControlDeck } from './components/ControlDeck';
+import { OfflineIndicator } from './components/OfflineIndicator';
+import { PWAInstallButton } from './components/PWAInstallButton';
 import { RaceHistoryStrip } from './components/RaceHistoryStrip';
 import { StartingGantry } from './components/StartingGantry';
 import {
@@ -300,6 +302,8 @@ export default function App() {
           </h1>
 
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <PWAInstallButton />
+
             <button
               type="button"
               onClick={handleTestSound}
@@ -356,6 +360,8 @@ export default function App() {
           onClearHistory={handleClearHistory}
         />
       </main>
+
+      <OfflineIndicator />
     </div>
   );
 }

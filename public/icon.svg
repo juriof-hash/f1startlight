@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#0B0D11" />
+  <rect x="44" y="108" width="424" height="296" rx="34" fill="#161920" stroke="#2D3340" stroke-width="6" />
+  <!-- 5 F1 Light Pods -->
+  <g>
+    <!-- Pod 1 -->
+    <rect x="66" y="132" width="64" height="248" rx="16" fill="#0B0D11" stroke="#262B36" stroke-width="3" />
+    <circle cx="98" cy="178" r="20" fill="#22C55E" />
+    <circle cx="98" cy="242" r="20" fill="#1D222B" />
+    <circle cx="98" cy="316" r="20" fill="#E10600" />
+    <!-- Pod 2 -->
+    <rect x="145" y="132" width="64" height="248" rx="16" fill="#0B0D11" stroke="#262B36" stroke-width="3" />
+    <circle cx="177" cy="178" r="20" fill="#22C55E" />
+    <circle cx="177" cy="242" r="20" fill="#1D222B" />
+    <circle cx="177" cy="316" r="20" fill="#E10600" />
+    <!-- Pod 3 -->
+    <rect x="224" y="132" width="64" height="248" rx="16" fill="#0B0D11" stroke="#262B36" stroke-width="3" />
+    <circle cx="256" cy="178" r="20" fill="#22C55E" />
+    <circle cx="256" cy="242" r="20" fill="#1D222B" />
+    <circle cx="256" cy="316" r="20" fill="#E10600" />
+    <!-- Pod 4 -->
+    <rect x="303" y="132" width="64" height="248" rx="16" fill="#0B0D11" stroke="#262B36" stroke-width="3" />
+    <circle cx="335" cy="178" r="20" fill="#22C55E" />
+    <circle cx="335" cy="242" r="20" fill="#1D222B" />
+    <circle cx="335" cy="316" r="20" fill="#E10600" />
+    <!-- Pod 5 -->
+    <rect x="382" y="132" width="64" height="248" rx="16" fill="#0B0D11" stroke="#262B36" stroke-width="3" />
+    <circle cx="414" cy="178" r="20" fill="#22C55E" />
+    <circle cx="414" cy="242" r="20" fill="#1D222B" />
+    <circle cx="414" cy="316" r="20" fill="#E10600" />
+  </g>
+</svg>
