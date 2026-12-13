@@ -1,0 +1,6 @@
+{
+  "name": "그랑프리 출발 신호등",
+  "description": "아들과 함께하는 자동차 경주를 위한 F1 스타일 출발 신호등 및 사운드 타이머",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
